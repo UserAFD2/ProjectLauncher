@@ -1,4 +1,4 @@
-# PyQt6 Game Launcher
+# PyQt6 Project Launcher
 
 ![Work in Progress](https://img.shields.io/badge/status-in%20progress-orange) </br>
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue) </br>
