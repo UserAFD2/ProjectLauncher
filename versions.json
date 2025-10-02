@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "CardGame": {
+      "installed": true,
+      "version": "0.4",
+      "path": "games/cardgame/cardgame-v0.4.exe"
+    }
+  }
+}
